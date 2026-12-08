@@ -1,9 +1,11 @@
-# Record discovery: reusable workflow draft
+# Record discovery: reusable workflow
 
-This captures the research process for a future Cue Crate Scout feature and, if
-useful, an agent skill. It is not yet an installed skill, an autonomous buying agent,
-or a new recommendation UI. Keep the reusable method separate from each listener's
-private taste, ownership, and shopping context.
+The [record research module](../record_research/README.md) implements private briefs,
+ownership snapshots, bounded targeted Discogs seller searches, saved feedback and
+portable handoffs independently of the web server. Its [agent entry point](../record_research/AGENTS.md)
+makes this process reusable beyond a particular chat. It is not an installed skill,
+an autonomous buying agent or a new Scout UI. Keep the method separate from each
+listener's private taste, ownership and shopping context.
 
 ## Two connected loops
 
@@ -77,10 +79,10 @@ Show what was excluded and why, and describe bounded searches honestly. “No qu
 copy in the checked stock” is not “unavailable everywhere.” A programming arc is not
 proof of beat/key compatibility unless separately analyzed or rehearsed.
 
-## Proposed application boundaries
+## Application boundaries
 
 Keep preference snapshots and feedback under the selected local workspace, e.g.
-`data/workspace/<profile-id>/discovery-preferences.json`. These are private and ignored
+`data/workspace/<profile-id>/record-research/`. These are private and ignored
 by Git. A generic method, schema examples without real users, and future skill
 instructions can be public.
 
@@ -89,6 +91,9 @@ audition cards, record version-specific feedback, then run purchasing checks onl
 the chosen targets. Updating Wantlists, publishing playlists, contacting sellers,
 adding to carts, and buying are separate actions needing explicit user direction.
 
-Next step: validate the private preference snapshot with the listener, then specify
-the smallest Scout audition/feedback loop. Avoid building a full autonomous shopping
-system before that loop is useful.
+The CLI can initialize/validate a brief, snapshot local ownership, plan and run bounded
+seller queries, retain feedback and export a private handoff. It does not generate
+musical recommendations or calculate shipping. Seller location/comments and detailed
+pressing facts may still need manual verification; the CLI deliberately stores only
+limited metadata. The next application step is a small Scout audition/feedback UI
+built on these contracts, not a full autonomous shopping system.

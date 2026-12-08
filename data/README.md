@@ -10,6 +10,11 @@ This directory separates personal collection state and external API responses fr
 - `cache/discogs/users/<profile-id>/` — each profile's Wantlist; `cache/discogs/release-features.json` is shared because Discogs release metadata is not profile-specific.
 - `cache/sellers/` — fetched seller inventories; potentially large and safe to regenerate.
 - `reports/` — generated taste profiles and seller-scoring reports.
+- `workspace/<profile-id>/record-research/` — private research brief, dated ownership
+  snapshot, explicit feedback and bounded seller-search sessions. See the
+  [standalone module](../record_research/README.md).
+- `exports/` — deliberately generated private handoff bundles; back up separately and
+  review before sharing.
 
 ## Backup and sharing
 

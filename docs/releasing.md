@@ -15,19 +15,21 @@
 
 ## Keep the clean public history
 
-The private working history and existing public GitHub history are separate. Old private
-commits contain person-specific examples removed from the current source. Do not merge
+Use the [public GitHub repository](https://github.com/tortillacrisis/cue-crate) as the
+source of truth for new development. The old private working history is an archive.
+It contains person-specific examples removed from the current source. Do not merge
 that history into the public branch, use `--allow-unrelated-histories`, or mirror-push it.
 
-Use a separate checkout of the existing public branch. Transfer only the reviewed source
-snapshot and approved new files, without `.git`, ignored data, or local configuration.
-Review the diff there, rerun checks, and create a normal new commit on the existing public
-history. Use a deliberate publish/PR step; do not change visibility, rewrite history, or
-force-push as part of ordinary cleanup. Choose a privacy-appropriate public commit identity.
+If recovering work from the private archive, start from a checkout of the public branch.
+Transfer only reviewed source changes and approved new files, without `.git`, ignored
+data, or local configuration. Review the diff there, rerun checks, and create a normal
+new commit on the existing public history. Use a deliberate publish/PR step; do not
+change visibility, rewrite history, or force-push as part of ordinary cleanup. Choose
+a privacy-appropriate public commit identity.
 
-Some working checkouts use a private remote rather than the public project home. Verify the
-destination before any push. Git synchronization is not a backup of ignored collection data;
-back up personal working data separately.
+Older checkouts may still point to the former private remote. Verify the destination
+and ancestry before any push. Git synchronization is not a backup of ignored collection
+data; back up personal working data separately.
 
 ## GetSongBPM registration
 

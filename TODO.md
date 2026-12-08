@@ -116,6 +116,9 @@ implemented foundations, not a claim that every provider or deployment is fully 
 
 ## Discovery and taste feedback
 
+- [x] Add a distinct [record research module](record_research/README.md) with private
+  configurable briefs, optional local ownership snapshots, bounded read-only seller
+  searches, checkpoints, explainable reports, saved feedback and portable handoffs.
 - [ ] Build on [the reusable discovery workflow](docs/discovery-workflow.md): keep
   musical discovery separate from live purchasing checks, with profile-private taste
   snapshots and explicit search modes.

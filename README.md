@@ -70,7 +70,8 @@ copies, bins, and future setlists without losing individual ownership.
 - [Architecture and local-network security](docs/architecture.md) — one-server design and data boundaries.
 - [Credentials](docs/credentials.md) — Discogs, OpenCode Go, YouTube, and GetSongBPM setup.
 - [Phone intake and image models](docs/phone-intake.md) — new records, pending bundles, and model checks.
-- [Record discovery workflow](docs/discovery-workflow.md) — reusable research and taste-feedback draft for Scout.
+- [Record research module](record_research/README.md) — standalone targeted seller research, private briefs, feedback and agent handoffs.
+- [Record discovery workflow](docs/discovery-workflow.md) — the musical research method behind the module and future Scout integration.
 - [Themed Spotify playlists](docs/spotify-playlist-curation.md) — seed, expand, match, publish, and verify standalone playlists.
 - [Operations reference](docs/operations.md) — photo review, Discogs workflows, scouting, playlists, and advanced commands.
 - [Roadmap](TODO.md) — BPM/key enrichment, Spotify, and the live-gig assistant.

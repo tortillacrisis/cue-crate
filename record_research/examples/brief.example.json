@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "profile_id": "dj-one",
+  "goal": "Find records that bridge melodic dance music and raw electronic club tracks. Replace these fictional examples with your own brief.",
+  "lanes": [
+    {
+      "id": "synth-dance",
+      "description": "Electronic bass, drum machines and strong songs; not a strict genre or year rule.",
+      "reference_tracks": ["Example Artist — Example Track"],
+      "evidence": "Fictional template; ask the listener for actual reference tracks."
+    }
+  ],
+  "targets": [
+    {
+      "id": "example-track",
+      "artist": "Example Artist",
+      "title": "Example Track",
+      "version": "Original Mix",
+      "artist_aliases": [],
+      "track_aliases": [],
+      "lane_id": "synth-dance",
+      "rationale": "Fictional example; replace before using a live API.",
+      "role": "Bridge from song-led material to more electronic rhythms"
+    }
+  ],
+  "shopping": {
+    "currency": "EUR",
+    "max_price": 25,
+    "minimum_media_grade": "VG+",
+    "preferred_minimum_rating": 4,
+    "sparse_vote_threshold": 25,
+    "allowed_formats": ["12\"", "LP"],
+    "allow_unofficial": false,
+    "sellers": [],
+    "destination": "Confirm country and shipping assumptions before a hunt"
+  },
+  "limits": {
+    "pages_per_query": 2,
+    "per_page": 100,
+    "requests_per_run": 60,
+    "release_requests_per_run": 20
+  },
+  "notes": ["A reference track is not proof of vinyl ownership, an approved target or purchase permission."],
+  "provenance": {"kind": "fictional_example"}
+}

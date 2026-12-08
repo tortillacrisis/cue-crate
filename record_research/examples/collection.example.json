@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "source": "Fictional example; replace with a dated local snapshot",
+  "items": [
+    {
+      "artist": "Another Example Artist",
+      "title": "An Already Owned Album",
+      "owner": "DJ One",
+      "status": "owned",
+      "tracks": ["A Song On That Album"]
+    }
+  ]
+}
